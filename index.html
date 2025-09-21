@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarjeta de Reporte de Condiciones</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="card">
+    <h1>Tarjeta de Reporte de Condiciones</h1>
+    <form id="reporteForm">
+      <label for="nombre">Nombre:</label>
+      <input type="text" id="nombre" required>
+
+      <label for="condicion">Condición observada:</label>
+      <input type="text" id="condicion" required>
+
+      <label for="infraccion">Infracción reportada:</label>
+      <input type="text" id="infraccion" required>
+
+      <label for="comentario">Comentario adicional:</label>
+      <textarea id="comentario"></textarea>
+
+      <button type="submit">Enviar reporte</button>
+    </form>
+    <p id="mensaje"></p>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>
